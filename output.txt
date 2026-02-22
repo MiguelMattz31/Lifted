@@ -1,0 +1,1680 @@
+C:\Users\gabriel\.gemini\antigravity\scratch\nextjs-supabase-app
+├── node_modules
+|  ├── @alloc
+|  |  └── quick-lru
+|  ├── @babel
+|  |  ├── code-frame
+|  |  |  └── lib
+|  |  ├── compat-data
+|  |  |  └── data
+|  |  ├── core
+|  |  |  ├── lib
+|  |  |  └── src
+|  |  ├── generator
+|  |  |  └── lib
+|  |  ├── helper-annotate-as-pure
+|  |  |  └── lib
+|  |  ├── helper-compilation-targets
+|  |  |  └── lib
+|  |  ├── helper-create-class-features-plugin
+|  |  |  └── lib
+|  |  ├── helper-create-regexp-features-plugin
+|  |  |  └── lib
+|  |  ├── helper-define-polyfill-provider
+|  |  |  ├── esm
+|  |  |  └── lib
+|  |  ├── helper-globals
+|  |  |  └── data
+|  |  ├── helper-member-expression-to-functions
+|  |  |  └── lib
+|  |  ├── helper-module-imports
+|  |  |  └── lib
+|  |  ├── helper-module-transforms
+|  |  |  └── lib
+|  |  ├── helper-optimise-call-expression
+|  |  |  └── lib
+|  |  ├── helper-plugin-utils
+|  |  |  └── lib
+|  |  ├── helper-remap-async-to-generator
+|  |  |  └── lib
+|  |  ├── helper-replace-supers
+|  |  |  └── lib
+|  |  ├── helper-skip-transparent-expression-wrappers
+|  |  |  └── lib
+|  |  ├── helper-string-parser
+|  |  |  └── lib
+|  |  ├── helper-validator-identifier
+|  |  |  └── lib
+|  |  ├── helper-validator-option
+|  |  |  └── lib
+|  |  ├── helper-wrap-function
+|  |  |  └── lib
+|  |  ├── helpers
+|  |  |  └── lib
+|  |  ├── parser
+|  |  |  ├── bin
+|  |  |  ├── lib
+|  |  |  └── typings
+|  |  ├── plugin-bugfix-firefox-class-in-computed-class-key
+|  |  |  └── lib
+|  |  ├── plugin-bugfix-safari-class-field-initializer-scope
+|  |  |  └── lib
+|  |  ├── plugin-bugfix-safari-id-destructuring-collision-in-function-expression
+|  |  |  └── lib
+|  |  ├── plugin-bugfix-v8-spread-parameters-in-optional-chaining
+|  |  |  └── lib
+|  |  ├── plugin-bugfix-v8-static-class-fields-redefine-readonly
+|  |  |  └── lib
+|  |  ├── plugin-proposal-private-property-in-object
+|  |  |  └── lib
+|  |  ├── plugin-syntax-import-assertions
+|  |  |  └── lib
+|  |  ├── plugin-syntax-import-attributes
+|  |  |  └── lib
+|  |  ├── plugin-syntax-unicode-sets-regex
+|  |  |  └── lib
+|  |  ├── plugin-transform-arrow-functions
+|  |  |  └── lib
+|  |  ├── plugin-transform-async-generator-functions
+|  |  |  └── lib
+|  |  ├── plugin-transform-async-to-generator
+|  |  |  └── lib
+|  |  ├── plugin-transform-block-scoped-functions
+|  |  |  └── lib
+|  |  ├── plugin-transform-block-scoping
+|  |  |  └── lib
+|  |  ├── plugin-transform-class-properties
+|  |  |  └── lib
+|  |  ├── plugin-transform-class-static-block
+|  |  |  └── lib
+|  |  ├── plugin-transform-classes
+|  |  |  └── lib
+|  |  ├── plugin-transform-computed-properties
+|  |  |  └── lib
+|  |  ├── plugin-transform-destructuring
+|  |  |  └── lib
+|  |  ├── plugin-transform-dotall-regex
+|  |  |  └── lib
+|  |  ├── plugin-transform-duplicate-keys
+|  |  |  └── lib
+|  |  ├── plugin-transform-duplicate-named-capturing-groups-regex
+|  |  |  └── lib
+|  |  ├── plugin-transform-dynamic-import
+|  |  |  └── lib
+|  |  ├── plugin-transform-explicit-resource-management
+|  |  |  └── lib
+|  |  ├── plugin-transform-exponentiation-operator
+|  |  |  └── lib
+|  |  ├── plugin-transform-export-namespace-from
+|  |  |  └── lib
+|  |  ├── plugin-transform-for-of
+|  |  |  └── lib
+|  |  ├── plugin-transform-function-name
+|  |  |  └── lib
+|  |  ├── plugin-transform-json-strings
+|  |  |  └── lib
+|  |  ├── plugin-transform-literals
+|  |  |  └── lib
+|  |  ├── plugin-transform-logical-assignment-operators
+|  |  |  └── lib
+|  |  ├── plugin-transform-member-expression-literals
+|  |  |  └── lib
+|  |  ├── plugin-transform-modules-amd
+|  |  |  └── lib
+|  |  ├── plugin-transform-modules-commonjs
+|  |  |  └── lib
+|  |  ├── plugin-transform-modules-systemjs
+|  |  |  └── lib
+|  |  ├── plugin-transform-modules-umd
+|  |  |  └── lib
+|  |  ├── plugin-transform-named-capturing-groups-regex
+|  |  |  └── lib
+|  |  ├── plugin-transform-new-target
+|  |  |  └── lib
+|  |  ├── plugin-transform-nullish-coalescing-operator
+|  |  |  └── lib
+|  |  ├── plugin-transform-numeric-separator
+|  |  |  └── lib
+|  |  ├── plugin-transform-object-rest-spread
+|  |  |  └── lib
+|  |  ├── plugin-transform-object-super
+|  |  |  └── lib
+|  |  ├── plugin-transform-optional-catch-binding
+|  |  |  └── lib
+|  |  ├── plugin-transform-optional-chaining
+|  |  |  └── lib
+|  |  ├── plugin-transform-parameters
+|  |  |  └── lib
+|  |  ├── plugin-transform-private-methods
+|  |  |  └── lib
+|  |  ├── plugin-transform-private-property-in-object
+|  |  |  └── lib
+|  |  ├── plugin-transform-property-literals
+|  |  |  └── lib
+|  |  ├── plugin-transform-regenerator
+|  |  |  └── lib
+|  |  ├── plugin-transform-regexp-modifiers
+|  |  |  └── lib
+|  |  ├── plugin-transform-reserved-words
+|  |  |  └── lib
+|  |  ├── plugin-transform-shorthand-properties
+|  |  |  └── lib
+|  |  ├── plugin-transform-spread
+|  |  |  └── lib
+|  |  ├── plugin-transform-sticky-regex
+|  |  |  └── lib
+|  |  ├── plugin-transform-template-literals
+|  |  |  └── lib
+|  |  ├── plugin-transform-typeof-symbol
+|  |  |  └── lib
+|  |  ├── plugin-transform-unicode-escapes
+|  |  |  └── lib
+|  |  ├── plugin-transform-unicode-property-regex
+|  |  |  └── lib
+|  |  ├── plugin-transform-unicode-regex
+|  |  |  └── lib
+|  |  ├── plugin-transform-unicode-sets-regex
+|  |  |  └── lib
+|  |  ├── preset-env
+|  |  |  ├── data
+|  |  |  └── lib
+|  |  ├── preset-modules
+|  |  |  ├── lib
+|  |  |  └── src
+|  |  ├── runtime
+|  |  |  ├── helpers
+|  |  |  └── regenerator
+|  |  ├── template
+|  |  |  └── lib
+|  |  ├── traverse
+|  |  |  └── lib
+|  |  └── types
+|  |     └── lib
+|  ├── @emnapi
+|  |  ├── core
+|  |  |  └── dist
+|  |  ├── runtime
+|  |  |  └── dist
+|  |  └── wasi-threads
+|  |     └── dist
+|  ├── @eslint
+|  |  ├── config-array
+|  |  |  └── dist
+|  |  ├── config-helpers
+|  |  |  └── dist
+|  |  ├── core
+|  |  |  └── dist
+|  |  ├── eslintrc
+|  |  |  ├── conf
+|  |  |  ├── dist
+|  |  |  └── lib
+|  |  ├── js
+|  |  |  ├── src
+|  |  |  └── types
+|  |  ├── object-schema
+|  |  |  └── dist
+|  |  └── plugin-kit
+|  |     └── dist
+|  ├── @eslint-community
+|  |  ├── eslint-utils
+|  |  |  └── node_modules
+|  |  └── regexpp
+|  ├── @humanfs
+|  |  ├── core
+|  |  |  ├── dist
+|  |  |  └── src
+|  |  └── node
+|  |     ├── dist
+|  |     └── src
+|  ├── @humanwhocodes
+|  |  ├── module-importer
+|  |  |  ├── dist
+|  |  |  └── src
+|  |  └── retry
+|  |     └── dist
+|  ├── @img
+|  |  ├── colour
+|  |  └── sharp-win32-x64
+|  |     └── lib
+|  ├── @jridgewell
+|  |  ├── gen-mapping
+|  |  |  ├── dist
+|  |  |  ├── src
+|  |  |  └── types
+|  |  ├── remapping
+|  |  |  ├── dist
+|  |  |  ├── src
+|  |  |  └── types
+|  |  ├── resolve-uri
+|  |  |  └── dist
+|  |  ├── source-map
+|  |  |  ├── dist
+|  |  |  ├── src
+|  |  |  └── types
+|  |  ├── sourcemap-codec
+|  |  |  ├── dist
+|  |  |  ├── src
+|  |  |  └── types
+|  |  └── trace-mapping
+|  |     ├── dist
+|  |     ├── src
+|  |     └── types
+|  ├── @kurkle
+|  |  └── color
+|  |     └── dist
+|  ├── @napi-rs
+|  |  └── wasm-runtime
+|  |     └── dist
+|  ├── @next
+|  |  ├── env
+|  |  |  └── dist
+|  |  ├── eslint-plugin-next
+|  |  |  └── dist
+|  |  └── swc-win32-x64-msvc
+|  ├── @nodelib
+|  |  ├── fs.scandir
+|  |  |  └── out
+|  |  ├── fs.stat
+|  |  |  └── out
+|  |  └── fs.walk
+|  |     └── out
+|  ├── @nolyfill
+|  |  └── is-core-module
+|  ├── @rollup
+|  |  ├── plugin-babel
+|  |  |  ├── dist
+|  |  |  └── types
+|  |  ├── plugin-node-resolve
+|  |  |  ├── dist
+|  |  |  └── types
+|  |  ├── plugin-replace
+|  |  |  ├── dist
+|  |  |  ├── node_modules
+|  |  |  ├── src
+|  |  |  └── types
+|  |  └── pluginutils
+|  |     ├── dist
+|  |     ├── node_modules
+|  |     └── types
+|  ├── @rtsao
+|  |  └── scc
+|  ├── @supabase
+|  |  ├── auth-js
+|  |  |  ├── dist
+|  |  |  └── src
+|  |  ├── functions-js
+|  |  |  ├── dist
+|  |  |  └── src
+|  |  ├── postgrest-js
+|  |  |  ├── dist
+|  |  |  └── src
+|  |  ├── realtime-js
+|  |  |  ├── dist
+|  |  |  └── src
+|  |  ├── ssr
+|  |  |  ├── dist
+|  |  |  ├── docs
+|  |  |  └── src
+|  |  ├── storage-js
+|  |  |  ├── dist
+|  |  |  └── src
+|  |  └── supabase-js
+|  |     ├── dist
+|  |     └── src
+|  ├── @surma
+|  |  └── rollup-plugin-off-main-thread
+|  |     ├── node_modules
+|  |     └── tests
+|  ├── @swc
+|  |  └── helpers
+|  |     ├── cjs
+|  |     ├── esm
+|  |     ├── scripts
+|  |     ├── src
+|  |     └── _
+|  ├── @tailwindcss
+|  |  ├── node
+|  |  |  └── dist
+|  |  ├── oxide
+|  |  ├── oxide-win32-x64-msvc
+|  |  └── postcss
+|  |     └── dist
+|  ├── @tybys
+|  |  └── wasm-util
+|  |     ├── dist
+|  |     └── lib
+|  ├── @types
+|  |  ├── eslint
+|  |  |  └── rules
+|  |  ├── eslint-scope
+|  |  ├── estree
+|  |  ├── glob
+|  |  ├── json-schema
+|  |  ├── json5
+|  |  ├── minimatch
+|  |  ├── node
+|  |  |  ├── assert
+|  |  |  ├── compatibility
+|  |  |  ├── dns
+|  |  |  ├── fs
+|  |  |  ├── readline
+|  |  |  ├── stream
+|  |  |  ├── timers
+|  |  |  ├── ts5.6
+|  |  |  └── web-globals
+|  |  ├── phoenix
+|  |  ├── react
+|  |  |  └── ts5.0
+|  |  ├── react-dom
+|  |  |  └── test-utils
+|  |  ├── resolve
+|  |  ├── trusted-types
+|  |  |  └── lib
+|  |  └── ws
+|  ├── @typescript-eslint
+|  |  ├── eslint-plugin
+|  |  |  ├── dist
+|  |  |  └── node_modules
+|  |  ├── parser
+|  |  |  └── dist
+|  |  ├── project-service
+|  |  |  └── dist
+|  |  ├── scope-manager
+|  |  |  └── dist
+|  |  ├── tsconfig-utils
+|  |  |  └── dist
+|  |  ├── type-utils
+|  |  |  └── dist
+|  |  ├── types
+|  |  |  └── dist
+|  |  ├── typescript-estree
+|  |  |  ├── dist
+|  |  |  └── node_modules
+|  |  ├── utils
+|  |  |  └── dist
+|  |  └── visitor-keys
+|  |     ├── dist
+|  |     └── node_modules
+|  ├── @unrs
+|  |  └── resolver-binding-win32-x64-msvc
+|  ├── @webassemblyjs
+|  |  ├── ast
+|  |  |  ├── esm
+|  |  |  ├── lib
+|  |  |  └── scripts
+|  |  ├── floating-point-hex-parser
+|  |  |  ├── esm
+|  |  |  └── lib
+|  |  ├── helper-api-error
+|  |  |  ├── esm
+|  |  |  └── lib
+|  |  ├── helper-buffer
+|  |  |  ├── esm
+|  |  |  └── lib
+|  |  ├── helper-numbers
+|  |  |  ├── esm
+|  |  |  ├── lib
+|  |  |  └── src
+|  |  ├── helper-wasm-bytecode
+|  |  |  ├── esm
+|  |  |  └── lib
+|  |  ├── helper-wasm-section
+|  |  |  ├── esm
+|  |  |  └── lib
+|  |  ├── ieee754
+|  |  |  ├── esm
+|  |  |  ├── lib
+|  |  |  └── src
+|  |  ├── leb128
+|  |  |  ├── esm
+|  |  |  └── lib
+|  |  ├── utf8
+|  |  |  ├── esm
+|  |  |  ├── lib
+|  |  |  ├── src
+|  |  |  └── test
+|  |  ├── wasm-edit
+|  |  |  ├── esm
+|  |  |  └── lib
+|  |  ├── wasm-gen
+|  |  |  ├── esm
+|  |  |  └── lib
+|  |  ├── wasm-opt
+|  |  |  ├── esm
+|  |  |  └── lib
+|  |  ├── wasm-parser
+|  |  |  ├── esm
+|  |  |  └── lib
+|  |  └── wast-printer
+|  |     ├── esm
+|  |     └── lib
+|  ├── @xtuc
+|  |  ├── ieee754
+|  |  |  └── dist
+|  |  └── long
+|  |     ├── dist
+|  |     └── src
+|  ├── acorn
+|  |  ├── bin
+|  |  └── dist
+|  ├── acorn-import-phases
+|  |  └── src
+|  ├── acorn-jsx
+|  ├── ajv
+|  |  ├── dist
+|  |  ├── lib
+|  |  |  ├── compile
+|  |  |  ├── dot
+|  |  |  ├── dotjs
+|  |  |  └── refs
+|  |  └── scripts
+|  ├── ajv-formats
+|  |  ├── dist
+|  |  ├── node_modules
+|  |  |  ├── ajv
+|  |  |  └── json-schema-traverse
+|  |  └── src
+|  ├── ajv-keywords
+|  |  └── keywords
+|  |     ├── dot
+|  |     └── dotjs
+|  ├── ansi-styles
+|  ├── argparse
+|  |  └── lib
+|  ├── aria-query
+|  |  └── lib
+|  |     ├── etc
+|  |     └── util
+|  ├── array-buffer-byte-length
+|  |  └── test
+|  ├── array-includes
+|  |  └── test
+|  ├── array-union
+|  ├── array-uniq
+|  ├── array.prototype.findlast
+|  |  └── test
+|  ├── array.prototype.findlastindex
+|  |  └── test
+|  ├── array.prototype.flat
+|  |  └── test
+|  ├── array.prototype.flatmap
+|  |  └── test
+|  ├── array.prototype.tosorted
+|  |  └── test
+|  ├── arraybuffer.prototype.slice
+|  |  └── test
+|  ├── ast-types-flow
+|  |  └── lib
+|  ├── async
+|  |  ├── dist
+|  |  └── internal
+|  ├── async-function
+|  |  └── test
+|  ├── at-least-node
+|  ├── available-typed-arrays
+|  |  └── test
+|  ├── axe-core
+|  |  └── locales
+|  ├── axobject-query
+|  |  └── lib
+|  |     ├── etc
+|  |     └── util
+|  ├── babel-loader
+|  |  └── lib
+|  ├── babel-plugin-polyfill-corejs2
+|  |  ├── esm
+|  |  └── lib
+|  ├── babel-plugin-polyfill-corejs3
+|  |  ├── core-js-compat
+|  |  ├── esm
+|  |  └── lib
+|  ├── babel-plugin-polyfill-regenerator
+|  |  ├── esm
+|  |  └── lib
+|  ├── balanced-match
+|  ├── baseline-browser-mapping
+|  |  └── dist
+|  ├── big.js
+|  ├── brace-expansion
+|  ├── braces
+|  |  └── lib
+|  ├── browserslist
+|  ├── buffer-from
+|  ├── builtin-modules
+|  ├── call-bind
+|  |  └── test
+|  ├── call-bind-apply-helpers
+|  |  └── test
+|  ├── call-bound
+|  |  └── test
+|  ├── callsites
+|  ├── caniuse-lite
+|  |  ├── data
+|  |  |  ├── features
+|  |  |  └── regions
+|  |  └── dist
+|  |     ├── lib
+|  |     └── unpacker
+|  ├── chalk
+|  |  └── source
+|  ├── chart.js
+|  |  ├── auto
+|  |  ├── dist
+|  |  |  ├── chunks
+|  |  |  ├── controllers
+|  |  |  ├── core
+|  |  |  ├── elements
+|  |  |  ├── helpers
+|  |  |  ├── platform
+|  |  |  ├── plugins
+|  |  |  ├── scales
+|  |  |  └── types
+|  |  └── helpers
+|  ├── chrome-trace-event
+|  |  └── dist
+|  ├── clean-webpack-plugin
+|  |  └── dist
+|  ├── client-only
+|  ├── color-convert
+|  ├── color-name
+|  ├── commander
+|  |  └── typings
+|  ├── common-tags
+|  |  ├── dist
+|  |  ├── es
+|  |  |  ├── codeBlock
+|  |  |  ├── commaLists
+|  |  |  ├── commaListsAnd
+|  |  |  ├── commaListsOr
+|  |  |  ├── html
+|  |  |  ├── inlineArrayTransformer
+|  |  |  ├── inlineLists
+|  |  |  ├── oneLine
+|  |  |  ├── oneLineCommaLists
+|  |  |  ├── oneLineCommaListsAnd
+|  |  |  ├── oneLineCommaListsOr
+|  |  |  ├── oneLineInlineLists
+|  |  |  ├── oneLineTrim
+|  |  |  ├── removeNonPrintingValuesTransformer
+|  |  |  ├── replaceResultTransformer
+|  |  |  ├── replaceStringTransformer
+|  |  |  ├── replaceSubstitutionTransformer
+|  |  |  ├── safeHtml
+|  |  |  ├── source
+|  |  |  ├── splitStringTransformer
+|  |  |  ├── stripIndent
+|  |  |  ├── stripIndents
+|  |  |  ├── stripIndentTransformer
+|  |  |  ├── TemplateTag
+|  |  |  ├── trimResultTransformer
+|  |  |  └── utils
+|  |  └── lib
+|  |     ├── codeBlock
+|  |     ├── commaLists
+|  |     ├── commaListsAnd
+|  |     ├── commaListsOr
+|  |     ├── html
+|  |     ├── inlineArrayTransformer
+|  |     ├── inlineLists
+|  |     ├── oneLine
+|  |     ├── oneLineCommaLists
+|  |     ├── oneLineCommaListsAnd
+|  |     ├── oneLineCommaListsOr
+|  |     ├── oneLineInlineLists
+|  |     ├── oneLineTrim
+|  |     ├── removeNonPrintingValuesTransformer
+|  |     ├── replaceResultTransformer
+|  |     ├── replaceStringTransformer
+|  |     ├── replaceSubstitutionTransformer
+|  |     ├── safeHtml
+|  |     ├── source
+|  |     ├── splitStringTransformer
+|  |     ├── stripIndent
+|  |     ├── stripIndents
+|  |     ├── stripIndentTransformer
+|  |     ├── TemplateTag
+|  |     ├── trimResultTransformer
+|  |     └── utils
+|  ├── commondir
+|  |  ├── example
+|  |  └── test
+|  ├── concat-map
+|  |  ├── example
+|  |  └── test
+|  ├── convert-source-map
+|  ├── cookie
+|  |  └── dist
+|  ├── core-js-compat
+|  ├── cross-spawn
+|  |  └── lib
+|  |     └── util
+|  ├── crypto-random-string
+|  ├── csstype
+|  ├── damerau-levenshtein
+|  |  ├── scripts
+|  |  └── test
+|  ├── data-view-buffer
+|  |  └── test
+|  ├── data-view-byte-length
+|  |  └── test
+|  ├── data-view-byte-offset
+|  |  └── test
+|  ├── dayjs
+|  |  ├── esm
+|  |  |  ├── locale
+|  |  |  └── plugin
+|  |  ├── locale
+|  |  └── plugin
+|  ├── debug
+|  |  └── src
+|  ├── deep-is
+|  |  ├── example
+|  |  └── test
+|  ├── deepmerge
+|  |  └── dist
+|  ├── define-data-property
+|  |  └── test
+|  ├── define-properties
+|  ├── del
+|  |  └── node_modules
+|  |     ├── array-union
+|  |     └── globby
+|  ├── detect-libc
+|  |  └── lib
+|  ├── dir-glob
+|  ├── doctrine
+|  |  └── lib
+|  ├── dunder-proto
+|  |  └── test
+|  ├── ejs
+|  |  ├── bin
+|  |  └── lib
+|  ├── electron-to-chromium
+|  ├── emoji-regex
+|  |  └── es2015
+|  ├── emojis-list
+|  ├── enhanced-resolve
+|  |  └── lib
+|  |     └── util
+|  ├── es-abstract
+|  |  ├── 2015
+|  |  |  └── tables
+|  |  ├── 2016
+|  |  |  └── tables
+|  |  ├── 2017
+|  |  |  └── tables
+|  |  ├── 2018
+|  |  |  └── tables
+|  |  ├── 2019
+|  |  |  └── tables
+|  |  ├── 2020
+|  |  |  ├── BigInt
+|  |  |  ├── Number
+|  |  |  └── tables
+|  |  ├── 2021
+|  |  |  ├── BigInt
+|  |  |  ├── Number
+|  |  |  └── tables
+|  |  ├── 2022
+|  |  |  ├── BigInt
+|  |  |  ├── Number
+|  |  |  └── tables
+|  |  ├── 2023
+|  |  |  ├── BigInt
+|  |  |  ├── Number
+|  |  |  └── tables
+|  |  ├── 2024
+|  |  |  ├── BigInt
+|  |  |  ├── Number
+|  |  |  └── tables
+|  |  ├── 2025
+|  |  |  ├── BigInt
+|  |  |  ├── Number
+|  |  |  └── tables
+|  |  ├── 5
+|  |  ├── helpers
+|  |  |  └── records
+|  |  └── operations
+|  ├── es-define-property
+|  |  └── test
+|  ├── es-errors
+|  |  └── test
+|  ├── es-iterator-helpers
+|  |  ├── aos
+|  |  ├── Iterator
+|  |  ├── Iterator.concat
+|  |  ├── Iterator.from
+|  |  ├── Iterator.prototype
+|  |  ├── Iterator.prototype.constructor
+|  |  ├── Iterator.prototype.drop
+|  |  ├── Iterator.prototype.every
+|  |  ├── Iterator.prototype.filter
+|  |  ├── Iterator.prototype.find
+|  |  ├── Iterator.prototype.flatMap
+|  |  ├── Iterator.prototype.forEach
+|  |  ├── Iterator.prototype.map
+|  |  ├── Iterator.prototype.reduce
+|  |  ├── Iterator.prototype.some
+|  |  ├── Iterator.prototype.take
+|  |  ├── Iterator.prototype.toArray
+|  |  ├── Iterator.zip
+|  |  ├── Iterator.zipKeyed
+|  |  ├── IteratorHelperPrototype
+|  |  ├── test
+|  |  |  └── helpers
+|  |  └── WrapForValidIteratorPrototype
+|  ├── es-module-lexer
+|  |  ├── dist
+|  |  └── types
+|  ├── es-object-atoms
+|  |  └── test
+|  ├── es-set-tostringtag
+|  |  └── test
+|  ├── es-shim-unscopables
+|  |  └── test
+|  ├── es-to-primitive
+|  |  ├── helpers
+|  |  └── test
+|  ├── escalade
+|  |  ├── dist
+|  |  └── sync
+|  ├── escape-string-regexp
+|  ├── eslint
+|  |  ├── bin
+|  |  ├── conf
+|  |  ├── lib
+|  |  |  ├── cli-engine
+|  |  |  ├── config
+|  |  |  ├── eslint
+|  |  |  ├── languages
+|  |  |  ├── linter
+|  |  |  ├── rule-tester
+|  |  |  ├── rules
+|  |  |  ├── services
+|  |  |  ├── shared
+|  |  |  └── types
+|  |  └── messages
+|  ├── eslint-config-next
+|  |  ├── dist
+|  |  └── node_modules
+|  |     └── globals
+|  ├── eslint-import-resolver-node
+|  |  └── node_modules
+|  |     └── debug
+|  ├── eslint-import-resolver-typescript
+|  |  └── lib
+|  ├── eslint-module-utils
+|  |  └── node_modules
+|  |     └── debug
+|  ├── eslint-plugin-import
+|  |  ├── config
+|  |  |  └── flat
+|  |  ├── docs
+|  |  |  └── rules
+|  |  ├── lib
+|  |  |  ├── core
+|  |  |  ├── exportMap
+|  |  |  └── rules
+|  |  ├── memo-parser
+|  |  └── node_modules
+|  |     └── debug
+|  ├── eslint-plugin-jsx-a11y
+|  |  ├── docs
+|  |  |  └── rules
+|  |  ├── lib
+|  |  |  ├── configs
+|  |  |  ├── rules
+|  |  |  └── util
+|  |  ├── __mocks__
+|  |  └── __tests__
+|  |     ├── src
+|  |     └── __util__
+|  ├── eslint-plugin-react
+|  |  ├── configs
+|  |  ├── lib
+|  |  |  ├── rules
+|  |  |  └── util
+|  |  └── node_modules
+|  |     └── resolve
+|  ├── eslint-plugin-react-hooks
+|  |  └── cjs
+|  ├── eslint-scope
+|  |  ├── dist
+|  |  └── lib
+|  ├── eslint-visitor-keys
+|  |  ├── dist
+|  |  └── lib
+|  ├── espree
+|  |  ├── dist
+|  |  └── lib
+|  ├── esquery
+|  |  └── dist
+|  ├── esrecurse
+|  ├── estraverse
+|  ├── estree-walker
+|  |  ├── dist
+|  |  ├── src
+|  |  └── types
+|  ├── esutils
+|  |  └── lib
+|  ├── events
+|  |  └── tests
+|  ├── fast-deep-equal
+|  |  └── es6
+|  ├── fast-glob
+|  |  ├── node_modules
+|  |  |  └── glob-parent
+|  |  └── out
+|  |     ├── managers
+|  |     ├── providers
+|  |     ├── readers
+|  |     ├── types
+|  |     └── utils
+|  ├── fast-json-stable-stringify
+|  |  ├── benchmark
+|  |  ├── example
+|  |  └── test
+|  ├── fast-levenshtein
+|  ├── fast-uri
+|  |  ├── benchmark
+|  |  ├── lib
+|  |  ├── test
+|  |  |  └── fixtures
+|  |  └── types
+|  ├── fastq
+|  |  └── test
+|  ├── file-entry-cache
+|  ├── filelist
+|  |  └── node_modules
+|  |     ├── brace-expansion
+|  |     └── minimatch
+|  ├── fill-range
+|  ├── find-cache-dir
+|  ├── find-up
+|  ├── flat-cache
+|  |  └── src
+|  ├── flatted
+|  |  ├── cjs
+|  |  ├── esm
+|  |  ├── php
+|  |  ├── python
+|  |  └── types
+|  ├── for-each
+|  |  └── test
+|  ├── fs-extra
+|  |  └── lib
+|  |     ├── copy
+|  |     ├── copy-sync
+|  |     ├── empty
+|  |     ├── ensure
+|  |     ├── fs
+|  |     ├── json
+|  |     ├── mkdirs
+|  |     ├── move
+|  |     ├── move-sync
+|  |     ├── output
+|  |     ├── path-exists
+|  |     ├── remove
+|  |     └── util
+|  ├── fs.realpath
+|  ├── function-bind
+|  |  └── test
+|  ├── function.prototype.name
+|  |  ├── helpers
+|  |  └── test
+|  ├── functions-have-names
+|  |  └── test
+|  ├── generator-function
+|  |  └── test
+|  ├── gensync
+|  |  └── test
+|  ├── get-intrinsic
+|  |  └── test
+|  ├── get-own-enumerable-property-symbols
+|  |  └── lib
+|  ├── get-proto
+|  |  └── test
+|  ├── get-symbol-description
+|  |  └── test
+|  ├── get-tsconfig
+|  |  └── dist
+|  ├── glob
+|  ├── glob-parent
+|  ├── glob-to-regexp
+|  ├── globals
+|  ├── globalthis
+|  |  └── test
+|  ├── globby
+|  ├── gopd
+|  |  └── test
+|  ├── graceful-fs
+|  ├── has-bigints
+|  |  └── test
+|  ├── has-flag
+|  ├── has-property-descriptors
+|  |  └── test
+|  ├── has-proto
+|  |  └── test
+|  ├── has-symbols
+|  |  └── test
+|  |     └── shams
+|  ├── has-tostringtag
+|  |  └── test
+|  |     └── shams
+|  ├── hasown
+|  ├── hermes-estree
+|  |  └── dist
+|  |     └── generated
+|  ├── hermes-parser
+|  |  └── dist
+|  |     ├── babel
+|  |     ├── estree
+|  |     ├── generated
+|  |     ├── transform
+|  |     ├── traverse
+|  |     └── utils
+|  ├── iceberg-js
+|  |  └── dist
+|  ├── idb
+|  |  └── build
+|  ├── ignore
+|  ├── import-fresh
+|  ├── imurmurhash
+|  ├── inflight
+|  ├── inherits
+|  ├── internal-slot
+|  |  └── test
+|  ├── is-array-buffer
+|  |  └── test
+|  ├── is-async-function
+|  |  └── test
+|  ├── is-bigint
+|  |  └── test
+|  ├── is-boolean-object
+|  |  └── test
+|  ├── is-bun-module
+|  |  ├── dist
+|  |  └── node_modules
+|  |     └── semver
+|  ├── is-callable
+|  |  └── test
+|  ├── is-core-module
+|  |  └── test
+|  ├── is-data-view
+|  |  └── test
+|  ├── is-date-object
+|  |  └── test
+|  ├── is-extglob
+|  ├── is-finalizationregistry
+|  |  └── test
+|  ├── is-generator-function
+|  |  └── test
+|  ├── is-glob
+|  ├── is-map
+|  |  └── test
+|  ├── is-module
+|  ├── is-negative-zero
+|  |  └── test
+|  ├── is-number
+|  ├── is-number-object
+|  |  └── test
+|  ├── is-obj
+|  ├── is-path-cwd
+|  ├── is-path-in-cwd
+|  ├── is-path-inside
+|  ├── is-regex
+|  |  └── test
+|  ├── is-regexp
+|  ├── is-set
+|  |  └── test
+|  ├── is-shared-array-buffer
+|  |  └── test
+|  ├── is-stream
+|  ├── is-string
+|  |  └── test
+|  ├── is-symbol
+|  |  └── test
+|  ├── is-typed-array
+|  |  └── test
+|  ├── is-weakmap
+|  |  └── test
+|  ├── is-weakref
+|  |  └── test
+|  ├── is-weakset
+|  |  └── test
+|  ├── isarray
+|  ├── isexe
+|  |  └── test
+|  ├── iterator.prototype
+|  |  └── test
+|  ├── jake
+|  |  ├── bin
+|  |  ├── lib
+|  |  |  ├── task
+|  |  |  └── utils
+|  |  └── test
+|  |     ├── integration
+|  |     └── unit
+|  ├── jest-worker
+|  |  ├── build
+|  |  |  ├── base
+|  |  |  └── workers
+|  |  └── node_modules
+|  |     └── supports-color
+|  ├── jiti
+|  |  ├── dist
+|  |  └── lib
+|  ├── js-tokens
+|  ├── js-yaml
+|  |  ├── bin
+|  |  ├── dist
+|  |  └── lib
+|  |     ├── schema
+|  |     └── type
+|  ├── jsesc
+|  |  ├── bin
+|  |  └── man
+|  ├── json-buffer
+|  |  └── test
+|  ├── json-parse-even-better-errors
+|  ├── json-schema
+|  |  └── lib
+|  ├── json-schema-traverse
+|  |  └── spec
+|  |     └── fixtures
+|  ├── json-stable-stringify-without-jsonify
+|  |  ├── example
+|  |  └── test
+|  ├── json5
+|  |  ├── dist
+|  |  └── lib
+|  ├── jsonfile
+|  ├── jsonpointer
+|  ├── jsx-ast-utils
+|  |  ├── lib
+|  |  |  └── values
+|  |  ├── src
+|  |  |  └── values
+|  |  └── __tests__
+|  |     └── src
+|  ├── keyv
+|  |  └── src
+|  ├── language-subtag-registry
+|  |  └── data
+|  |     └── json
+|  ├── language-tags
+|  |  └── lib
+|  ├── leven
+|  ├── levn
+|  |  └── lib
+|  ├── lightningcss
+|  |  └── node
+|  ├── lightningcss-win32-x64-msvc
+|  ├── loader-runner
+|  |  └── lib
+|  ├── loader-utils
+|  |  └── lib
+|  |     └── hash
+|  ├── locate-path
+|  ├── lodash
+|  |  └── fp
+|  ├── lodash.debounce
+|  ├── lodash.merge
+|  ├── lodash.sortby
+|  ├── loose-envify
+|  ├── lru-cache
+|  ├── magic-string
+|  |  └── dist
+|  ├── make-dir
+|  ├── math-intrinsics
+|  |  ├── constants
+|  |  └── test
+|  ├── merge-stream
+|  ├── merge2
+|  ├── micromatch
+|  ├── mime-db
+|  ├── mime-types
+|  ├── minimatch
+|  ├── minimist
+|  |  ├── example
+|  |  └── test
+|  ├── ms
+|  ├── nanoid
+|  |  ├── async
+|  |  ├── bin
+|  |  ├── non-secure
+|  |  └── url-alphabet
+|  ├── napi-postinstall
+|  |  └── lib
+|  ├── natural-compare
+|  ├── neo-async
+|  ├── next
+|  |  ├── compat
+|  |  ├── dist
+|  |  |  ├── api
+|  |  |  ├── bin
+|  |  |  ├── build
+|  |  |  ├── bundle-analyzer
+|  |  |  ├── cli
+|  |  |  ├── client
+|  |  |  ├── compiled
+|  |  |  ├── diagnostics
+|  |  |  ├── esm
+|  |  |  ├── experimental
+|  |  |  ├── export
+|  |  |  ├── lib
+|  |  |  ├── next-devtools
+|  |  |  ├── pages
+|  |  |  ├── server
+|  |  |  ├── shared
+|  |  |  ├── styled-jsx
+|  |  |  ├── telemetry
+|  |  |  └── trace
+|  |  ├── experimental
+|  |  |  ├── testing
+|  |  |  └── testmode
+|  |  ├── font
+|  |  |  ├── google
+|  |  |  └── local
+|  |  ├── image-types
+|  |  ├── legacy
+|  |  ├── navigation-types
+|  |  |  └── compat
+|  |  ├── node_modules
+|  |  |  └── postcss
+|  |  └── types
+|  ├── next-pwa
+|  ├── node-exports-info
+|  |  └── test
+|  ├── node-releases
+|  |  └── data
+|  |     ├── processed
+|  |     └── release-schedule
+|  ├── object-assign
+|  ├── object-inspect
+|  |  ├── example
+|  |  └── test
+|  |     └── browser
+|  ├── object-keys
+|  |  └── test
+|  ├── object.assign
+|  |  ├── dist
+|  |  └── test
+|  ├── object.entries
+|  |  └── test
+|  ├── object.fromentries
+|  |  └── test
+|  ├── object.groupby
+|  |  └── test
+|  ├── object.values
+|  |  └── test
+|  ├── once
+|  ├── optionator
+|  |  └── lib
+|  ├── own-keys
+|  |  └── test
+|  ├── p-limit
+|  ├── p-locate
+|  ├── p-map
+|  ├── p-try
+|  ├── parent-module
+|  ├── path-exists
+|  ├── path-is-absolute
+|  ├── path-is-inside
+|  |  └── lib
+|  ├── path-key
+|  ├── path-parse
+|  ├── path-type
+|  ├── picocolors
+|  ├── picomatch
+|  |  └── lib
+|  ├── pify
+|  ├── pinkie
+|  ├── pinkie-promise
+|  ├── pkg-dir
+|  |  └── node_modules
+|  |     ├── find-up
+|  |     ├── locate-path
+|  |     ├── p-limit
+|  |     └── p-locate
+|  ├── possible-typed-array-names
+|  |  └── test
+|  ├── postcss
+|  |  └── lib
+|  ├── prelude-ls
+|  |  └── lib
+|  ├── pretty-bytes
+|  ├── prop-types
+|  |  └── lib
+|  ├── punycode
+|  ├── queue-microtask
+|  ├── randombytes
+|  ├── react
+|  |  └── cjs
+|  ├── react-chartjs-2
+|  |  └── dist
+|  ├── react-dom
+|  |  └── cjs
+|  ├── react-is
+|  |  ├── cjs
+|  |  └── umd
+|  ├── reflect.getprototypeof
+|  |  └── test
+|  ├── regenerate
+|  ├── regenerate-unicode-properties
+|  |  ├── Binary_Property
+|  |  ├── General_Category
+|  |  ├── Property_of_Strings
+|  |  ├── Script
+|  |  └── Script_Extensions
+|  ├── regexp.prototype.flags
+|  |  └── test
+|  ├── regexpu-core
+|  |  └── data
+|  ├── regjsgen
+|  ├── regjsparser
+|  |  └── bin
+|  ├── require-from-string
+|  ├── resolve
+|  |  ├── bin
+|  |  ├── example
+|  |  ├── lib
+|  |  └── test
+|  |     ├── dotdot
+|  |     ├── module_dir
+|  |     ├── node_path
+|  |     ├── pathfilter
+|  |     ├── precedence
+|  |     ├── resolver
+|  |     └── shadowed_core
+|  ├── resolve-from
+|  ├── resolve-pkg-maps
+|  |  └── dist
+|  ├── reusify
+|  |  └── benchmarks
+|  ├── rimraf
+|  ├── rollup
+|  |  └── dist
+|  |     ├── bin
+|  |     ├── es
+|  |     └── shared
+|  ├── rollup-plugin-terser
+|  |  └── node_modules
+|  |     ├── jest-worker
+|  |     └── serialize-javascript
+|  ├── run-parallel
+|  ├── safe-array-concat
+|  |  └── test
+|  ├── safe-buffer
+|  ├── safe-push-apply
+|  |  └── test
+|  ├── safe-regex-test
+|  |  └── test
+|  ├── scheduler
+|  |  └── cjs
+|  ├── schema-utils
+|  |  ├── declarations
+|  |  |  ├── keywords
+|  |  |  └── util
+|  |  └── dist
+|  |     ├── keywords
+|  |     └── util
+|  ├── semver
+|  |  └── bin
+|  ├── serialize-javascript
+|  ├── set-function-length
+|  ├── set-function-name
+|  ├── set-proto
+|  |  └── test
+|  ├── sharp
+|  |  ├── install
+|  |  ├── lib
+|  |  ├── node_modules
+|  |  |  └── semver
+|  |  └── src
+|  ├── shebang-command
+|  ├── shebang-regex
+|  ├── side-channel
+|  |  └── test
+|  ├── side-channel-list
+|  |  └── test
+|  ├── side-channel-map
+|  |  └── test
+|  ├── side-channel-weakmap
+|  |  └── test
+|  ├── slash
+|  ├── source-list-map
+|  |  └── lib
+|  ├── source-map
+|  |  ├── dist
+|  |  └── lib
+|  ├── source-map-js
+|  |  └── lib
+|  ├── source-map-support
+|  ├── sourcemap-codec
+|  |  └── dist
+|  |     └── types
+|  ├── stable-hash
+|  |  └── dist
+|  ├── stop-iteration-iterator
+|  |  └── test
+|  ├── string.prototype.includes
+|  |  └── tests
+|  ├── string.prototype.matchall
+|  |  └── test
+|  ├── string.prototype.repeat
+|  |  └── tests
+|  ├── string.prototype.trim
+|  |  └── test
+|  ├── string.prototype.trimend
+|  |  └── test
+|  ├── string.prototype.trimstart
+|  |  └── test
+|  ├── stringify-object
+|  ├── strip-bom
+|  ├── strip-comments
+|  |  └── lib
+|  ├── strip-json-comments
+|  ├── styled-jsx
+|  |  ├── dist
+|  |  |  ├── babel
+|  |  |  ├── index
+|  |  |  └── webpack
+|  |  └── lib
+|  ├── supports-color
+|  ├── supports-preserve-symlinks-flag
+|  |  └── test
+|  ├── tailwindcss
+|  |  └── dist
+|  ├── tapable
+|  |  └── lib
+|  ├── temp-dir
+|  ├── tempy
+|  ├── terser
+|  |  ├── bin
+|  |  ├── dist
+|  |  ├── lib
+|  |  |  ├── compress
+|  |  |  └── utils
+|  |  └── tools
+|  ├── terser-webpack-plugin
+|  |  ├── dist
+|  |  ├── node_modules
+|  |  |  ├── ajv
+|  |  |  ├── ajv-keywords
+|  |  |  ├── json-schema-traverse
+|  |  |  └── schema-utils
+|  |  └── types
+|  ├── tinyglobby
+|  |  ├── dist
+|  |  └── node_modules
+|  |     ├── fdir
+|  |     └── picomatch
+|  ├── to-regex-range
+|  ├── tr46
+|  |  └── lib
+|  ├── ts-api-utils
+|  |  └── lib
+|  ├── tsconfig-paths
+|  |  ├── lib
+|  |  |  └── __tests__
+|  |  ├── node_modules
+|  |  |  └── json5
+|  |  └── src
+|  |     └── __tests__
+|  ├── tslib
+|  |  └── modules
+|  ├── type-check
+|  |  └── lib
+|  ├── type-fest
+|  |  └── source
+|  ├── typed-array-buffer
+|  |  └── test
+|  ├── typed-array-byte-length
+|  |  └── test
+|  ├── typed-array-byte-offset
+|  |  └── test
+|  ├── typed-array-length
+|  |  └── test
+|  ├── typescript
+|  |  ├── bin
+|  |  └── lib
+|  |     ├── cs
+|  |     ├── de
+|  |     ├── es
+|  |     ├── fr
+|  |     ├── it
+|  |     ├── ja
+|  |     ├── ko
+|  |     ├── pl
+|  |     ├── pt-br
+|  |     ├── ru
+|  |     ├── tr
+|  |     ├── zh-cn
+|  |     └── zh-tw
+|  ├── typescript-eslint
+|  |  └── dist
+|  ├── unbox-primitive
+|  |  └── test
+|  ├── undici-types
+|  ├── unicode-canonical-property-names-ecmascript
+|  ├── unicode-match-property-ecmascript
+|  ├── unicode-match-property-value-ecmascript
+|  |  └── data
+|  ├── unicode-property-aliases-ecmascript
+|  ├── unique-string
+|  ├── universalify
+|  ├── unrs-resolver
+|  ├── upath
+|  |  └── build
+|  |     └── code
+|  ├── update-browserslist-db
+|  ├── uri-js
+|  |  └── dist
+|  |     ├── es5
+|  |     └── esnext
+|  ├── watchpack
+|  |  ├── lib
+|  |  └── types
+|  ├── webidl-conversions
+|  |  └── lib
+|  ├── webpack
+|  |  ├── bin
+|  |  ├── hot
+|  |  ├── lib
+|  |  |  ├── asset
+|  |  |  ├── async-modules
+|  |  |  ├── cache
+|  |  |  ├── config
+|  |  |  ├── container
+|  |  |  ├── css
+|  |  |  ├── debug
+|  |  |  ├── dependencies
+|  |  |  ├── electron
+|  |  |  ├── errors
+|  |  |  ├── esm
+|  |  |  ├── hmr
+|  |  |  ├── ids
+|  |  |  ├── javascript
+|  |  |  ├── json
+|  |  |  ├── library
+|  |  |  ├── logging
+|  |  |  ├── node
+|  |  |  ├── optimize
+|  |  |  ├── performance
+|  |  |  ├── prefetch
+|  |  |  ├── rules
+|  |  |  ├── runtime
+|  |  |  ├── schemes
+|  |  |  ├── serialization
+|  |  |  ├── sharing
+|  |  |  ├── stats
+|  |  |  ├── url
+|  |  |  ├── util
+|  |  |  ├── wasm
+|  |  |  ├── wasm-async
+|  |  |  ├── wasm-sync
+|  |  |  ├── web
+|  |  |  └── webworker
+|  |  ├── node_modules
+|  |  |  ├── ajv
+|  |  |  ├── ajv-keywords
+|  |  |  ├── eslint-scope
+|  |  |  ├── estraverse
+|  |  |  ├── json-schema-traverse
+|  |  |  └── schema-utils
+|  |  └── schemas
+|  |     └── plugins
+|  ├── webpack-sources
+|  |  └── lib
+|  |     └── helpers
+|  ├── whatwg-url
+|  |  └── lib
+|  ├── which
+|  |  └── bin
+|  ├── which-boxed-primitive
+|  |  └── test
+|  ├── which-builtin-type
+|  |  └── test
+|  ├── which-collection
+|  |  └── test
+|  ├── which-typed-array
+|  |  └── test
+|  ├── word-wrap
+|  ├── workbox-background-sync
+|  |  ├── build
+|  |  ├── lib
+|  |  └── src
+|  |     └── lib
+|  ├── workbox-broadcast-update
+|  |  ├── build
+|  |  ├── src
+|  |  |  └── utils
+|  |  └── utils
+|  ├── workbox-build
+|  |  ├── build
+|  |  |  ├── lib
+|  |  |  ├── schema
+|  |  |  └── templates
+|  |  ├── node_modules
+|  |  |  ├── @apideck
+|  |  |  ├── ajv
+|  |  |  ├── json-schema-traverse
+|  |  |  └── source-map
+|  |  └── src
+|  |     ├── lib
+|  |     ├── schema
+|  |     └── templates
+|  ├── workbox-cacheable-response
+|  |  ├── build
+|  |  └── src
+|  ├── workbox-core
+|  |  ├── build
+|  |  ├── models
+|  |  |  └── messages
+|  |  ├── src
+|  |  |  ├── models
+|  |  |  ├── utils
+|  |  |  └── _private
+|  |  ├── utils
+|  |  └── _private
+|  ├── workbox-expiration
+|  |  ├── build
+|  |  ├── models
+|  |  └── src
+|  |     └── models
+|  ├── workbox-google-analytics
+|  |  ├── build
+|  |  ├── src
+|  |  |  └── utils
+|  |  └── utils
+|  ├── workbox-navigation-preload
+|  |  ├── build
+|  |  └── src
+|  ├── workbox-precaching
+|  |  ├── build
+|  |  ├── src
+|  |  |  └── utils
+|  |  └── utils
+|  ├── workbox-range-requests
+|  |  ├── build
+|  |  ├── src
+|  |  |  └── utils
+|  |  └── utils
+|  ├── workbox-recipes
+|  |  ├── build
+|  |  └── src
+|  ├── workbox-routing
+|  |  ├── build
+|  |  ├── src
+|  |  |  └── utils
+|  |  └── utils
+|  ├── workbox-strategies
+|  |  ├── build
+|  |  ├── plugins
+|  |  ├── src
+|  |  |  ├── plugins
+|  |  |  └── utils
+|  |  └── utils
+|  ├── workbox-streams
+|  |  ├── build
+|  |  ├── src
+|  |  |  └── utils
+|  |  └── utils
+|  ├── workbox-sw
+|  |  ├── build
+|  |  └── controllers
+|  ├── workbox-webpack-plugin
+|  |  ├── build
+|  |  |  └── lib
+|  |  ├── node_modules
+|  |  |  └── webpack-sources
+|  |  └── src
+|  |     └── lib
+|  ├── workbox-window
+|  |  ├── build
+|  |  ├── src
+|  |  |  └── utils
+|  |  └── utils
+|  ├── wrappy
+|  ├── ws
+|  |  └── lib
+|  ├── yallist
+|  ├── yocto-queue
+|  ├── zod
+|  |  ├── locales
+|  |  ├── mini
+|  |  ├── src
+|  |  |  ├── locales
+|  |  |  ├── mini
+|  |  |  ├── v3
+|  |  |  ├── v4
+|  |  |  └── v4-mini
+|  |  ├── v3
+|  |  |  ├── helpers
+|  |  |  └── locales
+|  |  ├── v4
+|  |  |  ├── classic
+|  |  |  ├── core
+|  |  |  ├── locales
+|  |  |  └── mini
+|  |  └── v4-mini
+|  └── zod-validation-error
+|     ├── v3
+|     └── v4
+├── public
+├── src
+|  ├── app
+|  |  ├── (auth)
+|  |  |  ├── login
+|  |  |  └── register
+|  |  └── (dashboard)
+|  ├── components
+|  ├── lib
+|  |  └── supabase
+|  └── types
+└── supabase
+   └── migrations
+
+directory: 1676
+
