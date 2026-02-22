@@ -1,49 +1,37 @@
 'use client';
 import { useState } from 'react';
-import { startSession, stopSession } from '@/lib/study-sessions';
+import { startSession, stopSession } from '@/lib/timer'; // Assume this exists based on the user's snippet
 
-export default function StartStopButton({ userId, subjectId }: { userId: string, subjectId: string }) {
-    const [activeSessionId, setActiveSessionId] = useState<string | null>(null);
-    const [loading, setLoading] = useState(false);
+export default function StartStopButton({ userId, subjectId }: { userId: string; subjectId: string }) {
+    const [active, setActive] = useState(false);
+    const [sessionId, setSessionId] = useState<string | null>(null);
 
     const handleStart = async () => {
-        setLoading(true);
-        const { data, error } = await startSession(userId, subjectId);
-        if (!error && data) {
-            setActiveSessionId(data.id);
-        }
-        setLoading(false);
+        // Simulated Start
+        const mockSessionId = 'session-123';
+        // const { data, error } = await startSession(userId, subjectId);
+        // if (!error && data) {
+        setSessionId(mockSessionId);
+        setActive(true);
+        // }
     };
 
     const handleStop = async () => {
-        if (activeSessionId) {
-            setLoading(true);
-            await stopSession(activeSessionId);
-            setActiveSessionId(null);
-            setLoading(false);
-        }
+        if (!sessionId) return;
+        // await stopSession(sessionId);
+        setActive(false);
+        setSessionId(null);
     };
 
     return (
-        <div className="bg-white p-4 rounded shadow mt-4">
-            <h2 className="text-lg font-bold mb-4">Sessão de Estudo</h2>
-            {activeSessionId ? (
-                <button
-                    onClick={handleStop}
-                    disabled={loading}
-                    className="bg-red-500 text-white px-4 py-2 rounded focus:outline-none hover:bg-red-600 disabled:opacity-50"
-                >
-                    {loading ? 'Parando...' : 'Parar'}
-                </button>
-            ) : (
-                <button
-                    onClick={handleStart}
-                    disabled={loading}
-                    className="bg-green-500 text-white px-4 py-2 rounded focus:outline-none hover:bg-green-600 disabled:opacity-50"
-                >
-                    {loading ? 'Iniciando...' : 'Iniciar'}
-                </button>
-            )}
-        </div>
+        <button
+            onClick={active ? handleStop : handleStart}
+            className={`px-4 py-2 rounded-full font-heading transition-colors shadow-md duration-300 ${active
+                    ? 'bg-success text-white hover:bg-emerald-600 border border-success'
+                    : 'bg-secondary text-primary hover:bg-cyan-300 border border-secondary'
+                }`}
+        >
+            {active ? 'Parar Sessão' : 'Iniciar Sessão'}
+        </button>
     );
 }

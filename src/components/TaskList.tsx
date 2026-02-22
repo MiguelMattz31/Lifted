@@ -1,32 +1,37 @@
 'use client';
-import { useEffect, useState } from 'react';
-import { supabase } from '@/lib/supabase';
+import React from 'react';
 
-export default function TaskList({ userId }: { userId: string }) {
-    const [tasks, setTasks] = useState<any[]>([]);
+type Task = { id: string; title: string; completed: boolean };
 
-    useEffect(() => {
-        async function fetchTasks() {
-            const { data } = await supabase
-                .from('tasks')
-                .select('*')
-                .eq('user_id', userId);
-            setTasks(data || []);
-        }
-        fetchTasks();
-    }, [userId]);
-
+export default function TaskList({ tasks, toggleTask }: { tasks: Task[]; toggleTask: (id: string) => void }) {
     return (
-        <div className="bg-white p-4 rounded shadow">
-            <h2 className="text-lg font-bold mb-4">Tarefas</h2>
-            <ul className="space-y-2">
-                {tasks.map(task => (
-                    <li key={task.id} className="flex justify-between">
-                        <span>{task.title}</span>
-                        <span>{task.completed ? '✔️' : '❌'}</span>
-                    </li>
-                ))}
-            </ul>
+        <div className="space-y-3">
+            {tasks.length === 0 ? (
+                <p className="text-gray-500 italic">Nenhuma tarefa encontrada.</p>
+            ) : (
+                tasks.map(task => (
+                    <div
+                        key={task.id}
+                        className={`p-4 rounded-xl shadow-sm border flex justify-between items-center transition-all duration-300 ${task.completed
+                                ? 'bg-success/10 border-success/30 opacity-70'
+                                : 'bg-white border-neutral hover:shadow-md'
+                            }`}
+                    >
+                        <span className={`font-sans ${task.completed ? 'line-through text-gray-500' : 'text-gray-800'}`}>
+                            {task.title}
+                        </span>
+                        <button
+                            onClick={() => toggleTask(task.id)}
+                            className={`text-sm font-bold px-3 py-1 rounded-full transition-colors ${task.completed
+                                    ? 'text-success bg-success/20 hover:bg-success/30'
+                                    : 'text-primary bg-primary/10 hover:bg-primary/20'
+                                }`}
+                        >
+                            {task.completed ? 'Desmarcar' : 'Concluir'}
+                        </button>
+                    </div>
+                ))
+            )}
         </div>
     );
 }

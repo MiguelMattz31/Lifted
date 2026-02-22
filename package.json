@@ -1,5 +1,5 @@
 {
-  "name": "nextjs-supabase-app",
+  "name": "lifted",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,24 +9,27 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@fontsource/inter": "^5.2.8",
+    "@fontsource/poppins": "^5.2.7",
     "@supabase/ssr": "^0.8.0",
     "@supabase/supabase-js": "^2.97.0",
+    "autoprefixer": "^10.4.24",
     "chart.js": "^4.5.1",
     "dayjs": "^1.11.19",
     "next": "16.1.6",
     "next-pwa": "^5.6.0",
+    "postcss": "^8.5.6",
     "react": "19.2.3",
     "react-chartjs-2": "^5.3.1",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "tailwindcss": "^3.4.19"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.1.6",
-    "tailwindcss": "^4",
     "typescript": "^5"
   }
 }

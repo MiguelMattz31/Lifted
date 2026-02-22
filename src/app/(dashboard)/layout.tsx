@@ -1,11 +1,11 @@
-'use client';
-import { ReactNode } from 'react';
+import React from 'react';
+import '../globals.css';
 
-export default function DashboardLayout({ children }: { children: ReactNode }) {
+export default function DashboardLayout({ children }: { children: React.ReactNode }) {
     return (
-        <div className="min-h-screen bg-gray-100">
-            <header className="bg-blue-600 text-white p-4 text-xl font-bold">
-                Painel de Estudo
+        <div className="min-h-screen bg-neutral font-sans">
+            <header className="bg-primary text-white p-4 font-heading text-xl">
+                Lifted
             </header>
             <main className="p-6">
                 {children}
